@@ -1,0 +1,14 @@
+C:\Users\Carlos Augusto Neto\Documents\FundamentosOO\Balta\obj\Debug\net10.0\Balta.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Carlos Augusto Neto\Documents\FundamentosOO\Balta\obj\Debug\net10.0\Balta.AssemblyInfoInputs.cache
+C:\Users\Carlos Augusto Neto\Documents\FundamentosOO\Balta\obj\Debug\net10.0\Balta.AssemblyInfo.cs
+C:\Users\Carlos Augusto Neto\Documents\FundamentosOO\Balta\obj\Debug\net10.0\Balta.csproj.CoreCompileInputs.cache
+C:\Users\Carlos Augusto Neto\Documents\FundamentosOO\Balta\bin\Debug\net10.0\Balta.exe
+C:\Users\Carlos Augusto Neto\Documents\FundamentosOO\Balta\bin\Debug\net10.0\Balta.deps.json
+C:\Users\Carlos Augusto Neto\Documents\FundamentosOO\Balta\bin\Debug\net10.0\Balta.runtimeconfig.json
+C:\Users\Carlos Augusto Neto\Documents\FundamentosOO\Balta\bin\Debug\net10.0\Balta.dll
+C:\Users\Carlos Augusto Neto\Documents\FundamentosOO\Balta\bin\Debug\net10.0\Balta.pdb
+C:\Users\Carlos Augusto Neto\Documents\FundamentosOO\Balta\obj\Debug\net10.0\Balta.dll
+C:\Users\Carlos Augusto Neto\Documents\FundamentosOO\Balta\obj\Debug\net10.0\refint\Balta.dll
+C:\Users\Carlos Augusto Neto\Documents\FundamentosOO\Balta\obj\Debug\net10.0\Balta.pdb
+C:\Users\Carlos Augusto Neto\Documents\FundamentosOO\Balta\obj\Debug\net10.0\Balta.genruntimeconfig.cache
+C:\Users\Carlos Augusto Neto\Documents\FundamentosOO\Balta\obj\Debug\net10.0\ref\Balta.dll
